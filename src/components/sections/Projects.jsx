@@ -13,14 +13,6 @@ const projects = [
     tech: ["React", "TypeScript"],
     github: "https://github.com/arrexha/Crypto_Tracker",
   },
-
-  {
-    title: "Weather App",
-    description:
-      "A simple weather application written in Python that retrieves and displays current weather information for a given location using a public weather API.",
-    tech: ["Python"],
-    github: "https://github.com/arrexha/Weather-App",
-  },
   {
     title: "This Portfolio",
     description: "The site you're on right now. Built with React, Vite and Tailwind CSS, deployed on Netlify.",
