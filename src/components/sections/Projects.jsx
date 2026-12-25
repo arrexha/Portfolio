@@ -2,16 +2,16 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const projects = [
   {
-    title: "One Tap",
-    description: "My personal link-in-bio page — all my socials in one place, one tap away.",
-    tech: ["React", "Vite", "Tailwind CSS"],
-    comingSoon: true,
-  },
-  {
     title: "Crypto Tracker",
     description: "Real-time cryptocurrency prices and market data.",
     tech: ["React", "TypeScript"],
     github: "https://github.com/arrexha/Crypto_Tracker",
+  },
+  {
+    title: "One Tap",
+    description: "My personal link-in-bio page — all my socials in one place, one tap away.",
+    tech: ["React", "Vite", "Tailwind CSS"],
+    comingSoon: true,
   },
   {
     title: "This Portfolio",
